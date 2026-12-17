@@ -1,0 +1,14 @@
+# Compilados y firmas: el APK va en Releases, nunca en el repo
+*.apk
+*.aab
+*.swb
+*.jks
+*.keystore
+local.properties
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/

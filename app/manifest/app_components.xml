@@ -1,0 +1,3 @@
+<provider android:name=".StickerProvider" android:authorities="com.gndev.stickerx.stickers" android:exported="true" android:readPermission="com.whatsapp.sticker.READ" android:grantUriPermissions="false" />
+<provider android:name=".ShareProvider" android:authorities="com.gndev.stickerx.share" android:exported="false" android:grantUriPermissions="true" />
+<service android:name=".WaPairingService" android:exported="false" android:foregroundServiceType="shortService" />

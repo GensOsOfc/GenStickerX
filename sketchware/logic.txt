@@ -1,0 +1,9 @@
+@MainActivity.java_var
+
+@MainActivity.java_list
+
+@MainActivity.java_components
+
+@MainActivity.java_events
+
+@MainActivity.java_func
